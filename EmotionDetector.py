@@ -19,5 +19,5 @@ if st.button("Analyze Emotion"):
     else:
       emotion = "Negative"
 
-        st.write("Polarity Score:", polarity)
-        st.write("Emotion Category:", emotion)
+      st.write("Polarity Score:", polarity)
+      st.write("Emotion Category:", emotion)
